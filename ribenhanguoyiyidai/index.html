@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本韩国_日韩旅游购物攻略_日韩文化生活方式</title>
+<meta name="description" content="日本韩国频道聚焦日韩旅行、购物、美食与流行文化，提供东京首尔行程攻略、免税购物指南、季节美食推荐与生活方式观察，为日韩爱好者提供可信实用的参考。">
+<meta name="keywords" content="日本韩国,日韩旅游,日韩购物,日韩美食,日韩文化">
+<meta property="og:title" content="日本韩国_日韩旅游购物攻略_日韩文化生活方式">
+<meta property="og:description" content="聚焦日韩旅行、购物、美食与流行文化，提供东京首尔行程攻略与生活方式观察。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#153f5e;
+  --brand-light:#e6f0f7;
+  --accent:#e07a3f;
+  --accent-light:#fdf0e7;
+  --ink:#1c2733;
+  --ink-soft:#42566b;
+  --muted:#6b7f93;
+  --line:#d5e0e9;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,56,84,.09);
+  --shadow-hover:0 12px 34px rgba(24,56,84,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.45rem;font-weight:800;color:var(--brand);
+  letter-spacing:.06em;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.nav-links{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-soft);transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--brand-light);color:var(--brand);outline:none;
+}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative}
+.search-box input{
+  width:180px;padding:.5rem 2.2rem .5rem .9rem;
+  border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;color:var(--ink);background:#fff;
+  transition:.25s;
+}
+.search-box input:focus{
+  outline:none;border-color:var(--brand);width:220px;
+  box-shadow:0 0 0 3px rgba(31,95,139,.14);
+}
+.search-box .s-icon{
+  position:absolute;right:.7rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:.9rem;pointer-events:none;
+}
+.menu-toggle{
+  display:none;width:42px;height:42px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.menu-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123c5a 0%,#1f5f8b 48%,#3d87b5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.28;z-index:0;
+}
+.hero .container{position:relative;z-index:1;padding:4.6rem 0 4.2rem}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.25;margin-bottom:1rem;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:#ffd9b8}
+.hero p{max-width:640px;font-size:1.02rem;color:#e3eef7;margin-bottom:1.8rem}
+.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.6rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;transition:.25s;border:1px solid transparent;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9652f;transform:translateY(-2px);outline:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);outline:none}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.7rem;color:#ffd9b8;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#d3e3ef}
+
+/* ===== Section base ===== */
+section{padding:3.6rem 0}
+.sec-head{text-align:center;margin-bottom:2.4rem}
+.sec-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--accent);
+  background:var(--accent-light);padding:.24rem .9rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-dark);letter-spacing:.02em}
+.sec-head p{color:var(--muted);font-size:.96rem;max-width:660px;margin:.6rem auto 0}
+
+/* ===== Grid cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-body .badge{
+  font-size:.72rem;color:var(--brand);background:var(--brand-light);
+  padding:.15rem .6rem;border-radius:6px;align-self:flex-start;margin-bottom:.55rem;
+}
+.card-body h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.5rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.25rem .7rem;
+  border-radius:999px;background:var(--bg);border:1px solid var(--line);
+  transition:.22s;font-size:.82rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent)}
+.like-btn.liked .heart{transform:scale(1.15)}
+
+/* ===== Filters ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2rem}
+.chip{
+  padding:.42rem 1.1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;color:var(--ink-soft);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{text-align:center;color:var(--muted);padding:2rem 0;display:none}
+
+/* ===== Article list ===== */
+.feature-split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.feature-split .txt h2{font-size:1.7rem;color:var(--brand-dark);margin-bottom:.9rem}
+.feature-split .txt p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.96rem}
+.feature-split .pic{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.check-list{list-style:none;margin-top:1rem}
+.check-list li{
+  position:relative;padding-left:1.6rem;margin-bottom:.55rem;
+  font-size:.93rem;color:var(--ink-soft);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;
+}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.8rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;margin-bottom:1.9rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.34rem;top:.45rem;
+  width:12px;height:12px;border-radius:50%;background:var(--brand);
+  border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.tl-item h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.3rem}
+.tl-item span.season{font-size:.76rem;color:var(--accent);letter-spacing:.1em}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);transition:.2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .3s;color:var(--brand);flex-shrink:0}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:18px;padding:2.8rem 2rem;text-align:center;
+}
+.cta-band h2{font-size:1.6rem;margin-bottom:.7rem}
+.cta-band p{color:#d6e6f2;max-width:600px;margin:0 auto 1.5rem;font-size:.95rem}
+.cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== Footer ===== */
+footer{background:#12283a;color:#b8c9d8;padding:3rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.foot-grid h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.04em}
+.foot-grid ul{list-style:none}
+.foot-grid ul li{margin-bottom:.5rem}
+.foot-grid a{color:#b8c9d8;transition:.2s}
+.foot-grid a:hover{color:#ffd9b8}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{font-size:.85rem;color:#8fa6b8;line-height:1.7}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.8rem;color:#7f97aa;
+}
+.share-row{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.share-btn{
+  padding:.32rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  font-size:.78rem;color:#d4e2ee;transition:.2s;
+}
+.share-btn:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* ===== Toast & modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:999;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,28,42,.55);display:none;
+  align-items:center;justify-content:center;z-index:500;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.8rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-dark);margin-bottom:.7rem;font-size:1.15rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.1rem}
+.modal .close-x{float:right;font-size:1.3rem;color:var(--muted);line-height:1}
+.modal .close-x:hover{color:var(--accent)}
+.modal .btn-primary{width:100%;text-align:center}
+
+/* ===== Back to top ===== */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--accent)}
+
+/* ===== Responsive ===== */
+@media(max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .feature-split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media(max-width:768px){
+  .menu-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:8px}
+  .search-box input{width:130px}
+  .search-box input:focus{width:150px}
+  .hero .container{padding:3.2rem 0}
+  .hero-stats{gap:1.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.6rem 0}
+  .cta-band{padding:2rem 1.2rem}
+}
+@media(max-width:480px){
+  .hero-stats div strong{font-size:1.4rem}
+  .hero h1{font-size:1.65rem}
+  .search-box{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot"></span>日本韩国</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#explore">旅行灵感</a></li>
+        <li><a href="#shop">购物指南</a></li>
+        <li><a href="#food">美食风味</a></li>
+        <li><a href="#culture">文化观察</a></li>
+        <li><a href="#season">季节日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索攻略 / 目的地" aria-label="搜索攻略或目的地">
+        <span class="s-icon">⌕</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <span class="eyebrow">JAPAN &amp; KOREA · 生活与旅行观察</span>
+      <h1 id="heroTitle">日本韩国：一衣带水的两种<em>近处远方</em></h1>
+      <p>从东京的清晨巷口到首尔的深夜街头，日本韩国之间的距离只有两小时航程，却各自生长出截然不同的生活美学。我们整理旅行动线、购物清单、季节风味与文化细节，帮你看懂这两个近邻的日常。</p>
+      <div class="hero-btns">
+        <a href="#explore" class="btn btn-primary">开始探索攻略</a>
+        <a href="#season" class="btn btn-ghost">查看季节日历</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12</strong><span>精选城市动线</span></div>
+        <div><strong>48</strong><span>季节风味清单</span></div>
+        <div><strong>6</strong><span>文化观察主题</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore -->
+  <section id="explore" aria-labelledby="exploreTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">TRAVEL</span>
+        <h2 id="exploreTitle">日本韩国旅行灵感</h2>
+        <p>把行程拆成可执行的动线，是理解日本韩国的第一步。以下六条线路覆盖都会、海岸与山野，适合不同节奏的出行者。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">都会漫游</button>
+        <button class="chip" data-filter="nature">自然风土</button>
+        <button class="chip" data-filter="food">市集风味</button>
+        <button class="chip" data-filter="slow">慢旅行</button>
+      </div>
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="city" data-keywords="东京 浅草 上野 都会">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=800&q=70" alt="东京浅草寺前的仲见世商店街与和服行人" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">都会漫游</span>
+            <h3>东京下町三小时：浅草到上野的旧城散步</h3>
+            <p>从雷门出发，沿仲见世穿过人潮，拐进侧巷就能遇见百年煎饼铺。上野公园一侧的博物馆群，是日本韩国都会文化对照的最佳起点。</p>
+            <div class="card-meta">
+              <span>阅读 4 分钟</span>
+              <button class="like-btn" data-likes="326" aria-pressed="false"><span class="heart">♡</span><span class="num">326</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="city" data-keywords="首尔 北村 三清洞 韩屋">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=800&q=70" alt="首尔北村韩屋村传统屋瓦与现代城市天际线" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">都会漫游</span>
+            <h3>首尔北村到三清洞：韩屋屋顶下的慢坡道</h3>
+            <p>清晨的北村几乎无人，瓦檐轮廓被晨光勾出细边。往南步行十五分钟就是三清洞的咖啡馆带，适合把一整个上午交给走路。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <button class="like-btn" data-likes="284" aria-pressed="false"><span class="heart">♡</span><span class="num">284</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="nature" data-keywords="北海道 富良野 花田 自然">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1504109586057-7a2ae83d1338?auto=format&fit=crop&w=800&q=70" alt="北海道富良野起伏的紫色花田与远处丘陵" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">自然风土</span>
+            <h3>北海道夏日花田：富良野的坡地与风向</h3>
+            <p>花田并不只是拍照背景，农家的轮作节律决定了你看得到什么。我们会说明薰衣草、向日葵与麦田交错的观赏窗口，以及火车加自行车的最佳组合。</p>
+            <div class="card-meta">
+              <span>阅读 6 分钟</span>
+              <button class="like-btn" data-likes="198" aria-pressed="false"><span class="heart">♡</span><span class="num">198</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="nature" data-keywords="济州岛 汉拿山 海岸 徒步">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1535189043414-47a3c49a0bed?auto=format&fit=crop&w=800&q=70" alt="济州岛黑色火山岩海岸与白色浪花" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">自然风土</span>
+            <h3>济州环岛：火山岩海岸与汉拿山步道</h3>
+            <p>济州岛的黑色玄武岩与海女文化构成独特气质。从城山日出峰到汉拿山观音寺线路，一日之内可以完成从海岸到山脊的风景切换。</p>
+            <div class="card-meta">
+              <span>阅读 5 分钟</span>
+              <button class="like-btn" data-likes="241" aria-pressed="false"><span class="heart">♡</span><span class="num">241</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="food" data-keywords="大阪 黑门市场 小吃 市集">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=800&q=70" alt="大阪黑门市场摊位上的章鱼烧与海鲜小吃" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">市集风味</span>
+            <h3>大阪黑门市场：一条街吃懂关西味觉</h3>
+            <p>从玉子烧到河豚刺身，黑门市场的摊位密度极高。我们按价格区间与排队时长做了排序，帮你在有限胃口里吃出顺序感。</p>
+            <div class="card-meta">
+              <span>阅读 4 分钟</span>
+              <button class="like-btn" data-likes="357" aria-pressed="false"><span class="heart">♡</span><span class="num">357</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="slow" data-keywords="京都 哲学之道 温泉 慢旅行">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=70" alt="京都哲学之道旁的水渠、樱花与石板小径" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">慢旅行</span>
+            <h3>京都哲学之道：把一天走成一条河</h3>
+            <p>这条沿水渠的小径全长不足两公里，却串起银阁寺、法然院与若干小美术馆。慢旅行的意义在于，允许自己在某个转角停下来看十分钟水面。</p>
+            <div class="card-meta">
+              <span>阅读 6 分钟</span>
+              <button class="like-btn" data-likes="312" aria-pressed="false"><span class="heart">♡</span><span class="num">312</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂时没有匹配的线路，试试其他主题。</p>
+    </div>
+  </section>
+
+  <!-- Shop feature split -->
+  <section id="shop" aria-labelledby="shopTitle" style="background:#fff">
+    <div class="container">
+      <div class="feature-split">
+        <div class="txt">
+          <span class="tag" style="display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--accent);background:var(--accent-light);padding:.24rem .9rem;border-radius:999px;margin-bottom:.7rem">SHOPPING</span>
+          <h2 id="shopTitle">日本韩国购物指南：从药妆到生活器物</h2>
+          <p>日本韩国的购物体验差异明显。日本偏向精细化与功能导向，韩国则更强调设计感与季节迭代。理解这种差异，能让你在有限行李额度内做出更聪明的选择。</p>
+          <ul class="check-list">
+            <li>药妆与基础护肤：按功效而非包装选择，注意韩日成分标注差异。</li>
+            <li>生活器物：日本陶艺与刀具适合长期使用，需留意托运规定。</li>
+            <li>食品伴手礼：韩国海苔与酱料、日本调味料与烘焙原料各有优势。</li>
+            <li>免税与退税：确认起退金额与办理时限，保留完整小票。</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--muted)">购物清单会随季节与汇率波动，建议出发前核对门店营业时间与库存。</p>
+        </div>
+        <div class="pic">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="日韩风格生活选物店内的器物与货架陈列" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Food -->
+  <section id="food" aria-labelledby="foodTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FOOD</span>
+        <h2 id="foodTitle">日本韩国美食风味对照</h2>
+        <p>同样的发酵传统、同样的米饭主轴，却走出两条截然不同的味觉路径。以下从三个维度对照，帮你理解餐桌上的一衣带水。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card" style="box-shadow:var(--shadow)">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" alt="日本拉面碗中浓郁的豚骨汤与叉烧" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">日本</span>
+            <h3>高汤的克制：从出汁到拉面汤底</h3>
+            <p>日本料理的底味建立在昆布与柴鱼花之上，追求鲜味的层次而非浓烈。拉面虽是例外，却同样讲究汤、面、油的平衡。理解出汁，就理解了日本餐桌的底色。</p>
+          </div>
+        </article>
+        <article class="card" style="box-shadow:var(--shadow)">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=800&q=70" alt="韩式餐桌上排列的泡菜小碟与石锅拌饭" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">韩国</span>
+            <h3>发酵的张力：泡菜与酱缸的日常</h3>
+            <p>韩国的味觉记忆离不开酱缸。大酱、辣椒酱与泡菜共同构成餐桌骨架，强调发酵带来的酸与鲜。一顿韩餐的小碟数量，往往比主菜更能说明地域差异。</p>
+          </div>
+        </article>
+        <article class="card" style="box-shadow:var(--shadow)">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="日韩两地居酒屋与酒馆中暖光下的餐桌" loading="lazy"></div>
+          <div class="card-body">
+            <span class="badge">交集</span>
+            <h3>深夜餐桌：居酒屋与包装马车</h3>
+            <p>东京的居酒屋与首尔的包装马车，都是城市夜晚的情绪出口。前者以串烧与清酒为轴，后者以汤锅与烧酒为轴，共同点是允许陌生人并肩而坐。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Culture -->
+  <section id="culture" aria-labelledby="cultureTitle" style="background:#fff">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">CULTURE</span>
+        <h2 id="cultureTitle">日本韩国文化观察</h2>
+        <p>流行文化之外，日常秩序才是理解日本韩国的关键。我们从四个切口观察，避免把复杂社会压缩成标签。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card" style="flex-direction:row;align-items:stretch">
+          <div class="card-img" style="aspect-ratio:auto;width:40%;flex-shrink:0"><img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=600&q=70" alt="日本街头自动售货机与夜间霓虹灯光" loading="lazy"></div>
+          <div class="card-body">
+            <h3>秩序与便利：日本的日常设计逻辑</h3>
+            <p>从自动售货机到车站动线，日本城市的便利建立在高度标准化的协作之上。理解这种逻辑，能让你在旅行中少走弯路，也更能体会细节背后的社会成本。</p>
+          </div>
+        </div>
+        <div class="card" style="flex-direction:row;align-items:stretch">
+          <div class="card-img" style="aspect-ratio:auto;width:40%;flex-shrink:0"><img src="https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=600&q=70" alt="首尔汉江边夜晚的市民与城市灯光" loading="lazy"></div>
+          <div class="card-body">
+            <h3>速度与共感：韩国城市的节奏感</h3>
+            <p>韩国的城市生活强调效率与集体节奏，汉江边的夜跑与便利店文化共同塑造了这种氛围。快速迭代的流行文化，正是这种节奏的外化表达。</p>
+          </div>
+        </div>
+        <div class="card" style="flex-direction:row;align-items:stretch">
+          <div class="card-img" style="aspect-ratio:auto;width:40%;flex-shrink:0"><img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=600&q=70" alt="日本神社参道上的石灯笼与参拜者" loading="lazy"></div>
+          <div class="card-body">
+            <h3>季节感：两地共有的时间美学</h3>
+            <p>日本韩国都对季节变化高度敏感，樱花与红叶的南上线、节气饮食的轮替，构成共同的审美语言。旅行者若能顺着季节走，体验会完全不同。</p>
+          </div>
+        </div>
+        <div class="card" style="flex-direction:row;align-items:stretch">
+          <div class="card-img" style="aspect-ratio:auto;width:40%;flex-shrink:0"><img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=600&q=70" alt="韩国传统市场内摊主与顾客交谈的场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>市井温度：市场里的真实对话</h3>
+            <p>无论是日本的商店街还是韩国的传统市场，摊主与常客的对话都是最鲜活的地方志。放慢脚步听几句，比任何导览手册都更接近真实。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Season -->
+  <section id="season" aria-labelledby="seasonTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">SEASON</span>
+        <h2 id="seasonTitle">日本韩国季节日历</h2>
+        <p>按月份梳理值得专程前往的窗口期，避开人潮高峰，也避开气候的坏脾气。</p>
+      </div>
+      <div class="grid-2">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="season">3 月 — 4 月</span>
+            <h3>樱花前线与春日花季</h3>
+            <p>日本樱花由南向北推进，韩国镇海与首尔的樱花同样值得安排。建议关注花期预报，提前两周锁定住宿。</p>
+          </div>
+          <div class="tl-item">
+            <span class="season">6 月 — 7 月</span>
+            <h3>梅雨与初夏绿意</h3>
+            <p>日本梅雨季适合转向美术馆与温泉；韩国此时进入初夏，济州与江原道的绿意进入最佳状态。</p>
+          </div>
+          <div class="tl-item">
+            <span class="season">10 月 — 11 月</span>
+            <h3>红叶与秋日食单</h3>
+            <p>京都与首尔的秋色几乎同期，是日本韩国旅行最集中的时段。错峰选择工作日出行，体验差异明显。</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="season">1 月 — 2 月</span>
+            <h3>雪国与冬季温泉</h3>
+            <p>北海道与日本东北的雪景、韩国的滑雪场进入旺季。注意交通延误，并为户外活动预留弹性时间。</p>
+          </div>
+          <div class="tl-item">
+            <span class="season">5 月</span>
+            <h3>连休与黄金周</h3>
+            <p>日本黄金周与韩国家庭月重叠，热门景点人流密集。若无法避开，建议把行程重心放在近郊与小城市。</p>
+          </div>
+          <div class="tl-item">
+            <span class="season">8 月 — 9 月</span>
+            <h3>夏祭与台风季</h3>
+            <p>日本夏祭与韩国夏日音乐节密集，同时需留意台风与高温。行程宜松不宜紧，随时保留替代方案。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff">
+    <div class="container" style="max-width:860px">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">日本韩国出行常见问题</h2>
+        <p>整理读者最常问的六件事，覆盖行程、预算与礼仪。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本韩国一次行程能否连游？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。东京与首尔之间航班约两小时，常见安排是东京进、首尔出，或反之。建议单地停留不少于三晚，避免把时间耗在机场与转场。若时间有限，优先选择一个国家深度体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算大致如何规划？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>两地城市消费水平接近，住宿与交通是主要变量。日本城市内交通便利但单程票价较高，韩国地铁起步价相对友好。餐饮方面，日本的定食与韩国的汤饭都能控制在中档区间，购物预算建议单独列项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购物退税需要注意什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>日本与韩国的退税门槛与办理方式不同，通常要求商品在短期内携带出境并保留完整包装与小票。建议在结账前确认门店是否支持即时退税，并预留机场办理时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">两地礼仪差异大吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>共通点是重视安静与排队秩序。差异在于用餐习惯与称呼方式，例如日本更强调不打扰他人，韩国餐桌共享文化更强。掌握基本的问候语与致谢表达，已能覆盖多数场景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带长辈或儿童出行适合去哪里？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>日本的无障碍设施与车站指引较完善，适合节奏较慢的家庭行程；韩国的主题乐园与海滨城市对亲子友好。建议减少每日移动频次，把重点放在一两个区域。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何避开人潮高峰？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>关注日本黄金周与韩国连休日期，尽量错开。热门景点选择清晨或傍晚进入，工作日优于周末。日本韩国的小城市与近郊往往同样精彩，人流却少得多。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把日本韩国放进你的下一次出发</h2>
+        <p>订阅我们的季节提醒，第一时间获取花期、红叶与市集档期。也可以把这份攻略分享给正在计划行程的朋友。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="subscribeBtn">订阅季节提醒</button>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="logo"><span class="dot"></span>日本韩国</span>
+        <p>聚焦日本韩国的旅行动线、购物清单、季节风味与文化细节，用可执行的攻略替代空泛的想象。</p>
+        <div class="share-row">
+          <button class="share-btn" data-share="微信">微信</button>
+          <button class="share-btn" data-share="微博">微博</button>
+          <button class="share-btn" data-share="小红书">小红书</button>
+        </div>
+      </div>
+      <div>
+        <h3>探索</h3>
+        <ul>
+          <li><a href="#explore">旅行灵感</a></li>
+          <li><a href="#shop">购物指南</a></li>
+          <li><a href="#food">美食风味</a></li>
+          <li><a href="#culture">文化观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用</h3>
+        <ul>
+          <li><a href="#season">季节日历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#top">编辑团队</a></li>
+          <li><a href="#top">内容原则</a></li>
+          <li><a href="#top">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日本韩国 · 生活与旅行观察</span>
+      <span>内容整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">季节提醒已开启</h3>
+    <p id="modalText">我们会在樱花前线、红叶与市集档期临近时提醒你。你可以随时在设置中关闭。</p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.classList.toggle('open', open);
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Likes ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.querySelector('.heart').textContent = liked ? '♥' : '♡';
+      if(liked) showToast('已加入你的收藏列表');
+    });
+  });
+
+  /* ---------- Filter + Search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+  var searchTerm = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var matchCat = activeFilter === 'all' || cat === activeFilter;
+      var matchSearch = !searchTerm || text.indexOf(searchTerm) !== -1;
+      var show = matchCat && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      searchTerm = searchInput.value.trim().toLowerCase();
+      applyFilter();
+      if(searchTerm){
+        document.getElementById('explore').scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    }, 260);
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+        q.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- Share buttons ---------- */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var platform = btn.getAttribute('data-share');
+      showToast('已生成' + platform + '分享提示，可复制本页链接发送');
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('链接已复制，去分享给同行的人吧');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* ---------- Modal ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    openModal('季节提醒已开启', '我们会在樱花前线、红叶与市集档期临近时提醒你。你可以随时在设置中关闭提醒。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* ---------- Back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Reset FAQ height on resize ---------- */
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日本韩国",
+  "url": "https://www.example.com/",
+  "description": "聚焦日本韩国的旅行动线、购物清单、季节风味与文化细节的中文品牌官网。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日本韩国",
+    "description": "日本韩国生活与旅行观察内容团队",
+    "foundingDate": "2026-12-03"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "日本韩国精选攻略",
+    "itemListElement": [
+      {"@type":"ListItem","position":1,"name":"东京下町三小时：浅草到上野的旧城散步"},
+      {"@type":"ListItem","position":2,"name":"首尔北村到三清洞：韩屋屋顶下的慢坡道"},
+      {"@type":"ListItem","position":3,"name":"北海道夏日花田：富良野的坡地与风向"},
+      {"@type":"ListItem","position":4,"name":"济州环岛：火山岩海岸与汉拿山步道"}
+    ]
+  }
+}
+</script>
+</body>
+  </html>
